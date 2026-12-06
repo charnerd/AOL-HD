@@ -1,4 +1,4 @@
 *.shader linguist-vendored
 *.cginc linguist-vendored
 *.hlsl linguist-vendored
-Assets/TextMesh\ Pro/** linguist-vendored
+Assets/TextMesh[[:space:]]Pro/** linguist-vendored
