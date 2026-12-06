@@ -22,6 +22,14 @@ public class PlayerMovement : MonoBehaviour
         float h = Input.GetAxis("Horizontal");
         float v = Input.GetAxis("Vertical");
 
+        // Touch joystick (phones/tablets) overrides the keyboard while it's being used
+        Vector2 touchMove = MobileControls.Move;
+        if (touchMove.sqrMagnitude > 0.01f)
+        {
+            h = touchMove.x;
+            v = touchMove.y;
+        }
+
         Vector2 pos = transform.position;
 
         pos.x += h * speed * Time.deltaTime;

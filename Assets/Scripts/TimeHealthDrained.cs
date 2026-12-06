@@ -171,7 +171,7 @@ public class TimeHealthDrained : MonoBehaviour
         }
 
         // 2. Handle Object Interaction
-        if (Input.GetKeyDown(KeyCode.E) && !isDead)
+        if ((Input.GetKeyDown(KeyCode.E) || MobileControls.ConsumeInteract()) && !isDead)   // E key or the touch Grab button
         {
             GameObject detectedObject = DetectObject();
             if (detectedObject != null)
